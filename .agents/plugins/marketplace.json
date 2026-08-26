@@ -1,0 +1,29 @@
+{
+  "name": "luciferous-ca-plugins",
+  "plugins": [
+    {
+      "name": "kanban-kit",
+      "source": {
+        "source": "git-subdir",
+        "path": "./plugins/kanban-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tool"
+    },
+    {
+      "name": "report-kit",
+      "source": {
+        "source": "git-subdir",
+        "path": "./plugins/report-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Producivity"
+    }
+  ]
+}

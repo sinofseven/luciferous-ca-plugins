@@ -1,0 +1,25 @@
+{
+  "name": "kanban-kit",
+  "version": "0.1.3",
+  "description": "Kanban ワークフロー一式（タスク追加・実行スキル、未完了リマインド hook）を提供するプラグイン",
+  "author": {
+    "name": "sinofseven"
+  },
+  "homepage": "https://github.com/sinofseven/luciferous-ca-plugins",
+  "repository": "https://github.com/sinofseven/luciferous-ca-plugins",
+  "license": "MIT",
+  "keywords": [
+    "kanban",
+    "task-management",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Kanban Kit",
+    "shortDescription": "Kanban形式でタスクの追加・計画・実装を管理",
+    "longDescription": "プロジェクト内のKanbanタスクを作成し、計画から実装、作業ログ、完了サマリーまで一貫したワークフローで管理します。",
+    "developerName": "sinofseven",
+    "category": "Developer Tool",
+    "websiteURL": "https://github.com/sinofseven/luciferous-ca-plugins"
+  }
+}

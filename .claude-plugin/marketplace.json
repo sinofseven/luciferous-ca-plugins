@@ -1,0 +1,25 @@
+{
+  "name": "luciferous-plugins",
+  "owner": {
+    "name": "sinofseven"
+  },
+  "metadata": {
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "kanban-kit",
+      "source": "./plugins/kanban-kit",
+      "description": "Kanban ワークフロー一式（タスク追加・実行スキル、未完了リマインド hook）を提供するプラグイン",
+      "category": "development",
+      "keywords": ["kanban", "task-management", "workflow"]
+    },
+    {
+      "name": "report-kit",
+      "source": "./plugins/report-kit",
+      "description": "ローカルドキュメント調査用の report ワークフロー（タスク追加・実行スキル、未完了リマインド hook）を提供するプラグイン",
+      "category": "productivity",
+      "keywords": ["report", "research", "documentation", "workflow"]
+    }
+  ]
+}
