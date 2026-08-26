@@ -25,6 +25,6 @@ for dir in "$REPORT_DIR"/*/; do
 done
 
 if [ ${#incomplete[@]} -gt 0 ]; then
-    echo "[report reminder] 未完了タスクがあります: ${incomplete[*]}"
+    echo "report reminder: 未完了タスクがあります: ${incomplete[*]}"
     echo "作業が進んだら reports/{xxxx}_{title}/log.md へ記録し、完了時は report ファイルへ完了サマリーを追記してください。"
 fi

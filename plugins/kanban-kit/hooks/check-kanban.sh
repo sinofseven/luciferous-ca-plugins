@@ -25,6 +25,6 @@ for dir in "$KANBAN_DIR"/*/; do
 done
 
 if [ ${#incomplete[@]} -gt 0 ]; then
-    echo "[kanban reminder] 未完了タスクがあります: ${incomplete[*]}"
+    echo "kanban reminder: 未完了タスクがあります: ${incomplete[*]}"
     echo "作業が進んだら kanban/{xxxx}_{title}/log.md へ記録し、完了時は kanban ファイルへ完了サマリーを追記してください。"
 fi
