@@ -12,8 +12,9 @@ Claude CodeとCodex向けプラグイン集。複数のプラグインを提供�
 ### Claude Code
 
 ```bash
-$ claude plugin marketplace add sinofseven/luciferous-ca-plugins
-$ claude plugin add kanban-kit@luciferous-ca-plugins
+claude plugin marketplace add sinofseven/luciferous-ca-plugins
+claude plugin install kanban-kit@luciferous-ca-plugins
+claude plugin install report-kit@luciferous-ca-plugins
 ```
 
 ### Codex

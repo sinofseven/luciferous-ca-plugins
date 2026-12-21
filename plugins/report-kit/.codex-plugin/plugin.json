@@ -1,6 +1,6 @@
 {
   "name": "report-kit",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "ローカルドキュメント調査用の report ワークフロー（タスク追加・実行スキル、未完了リマインド hook）を提供するプラグイン",
   "author": {
     "name": "sinofseven"

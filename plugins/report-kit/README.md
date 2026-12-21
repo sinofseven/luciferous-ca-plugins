@@ -4,32 +4,42 @@
 
 ## 概要
 
-`report-kit` は `/add-report` と `/report` スキルを提供し、ローカルのドキュメント群を体系的に調査・記録するためのワークフローをサポートします。
+`report-kit` は `/report-kit:add-report` と `/report-kit:report` スキルを提供し、ローカルのドキュメント群を体系的に調査・記録するためのワークフローをサポートします。
 
 - 調査タスクを `reports/` ディレクトリで管理
 - 詳細なログを `reports/{xxxx}_{title}/log.md` に記録
 - 未完了タスクを自動でリマインド
 
+## インストール
+
+Claude Code のセッション内で以下を実行します。
+
+```text
+/plugin marketplace add sinofseven/luciferous-ca-plugins
+/plugin install report-kit@luciferous-ca-plugins
+```
+
 ## スキル
 
-### `/add-report`
+### `/report-kit:add-report`
 
 調査タスクを新規作成します。
+タスクの起票には macOS または Linux 上の Python 3.8 以降が必要です。
 
 ```
-/add-report [タイトル]
+/report-kit:add-report [タイトル]
 ```
 
 - 「知りたいこと」と「目的」を収集してタスクファイルを生成
 - `reports/{xxxx}_{title}/{xxxx}_{title}.md` として保存
-- 作成後に `/report` を起動するか確認
+- 作成後に `/report-kit:report` を起動するか確認
 
-### `/report`
+### `/report-kit:report`
 
 調査タスクを実行します。
 
 ```
-/report [タスク番号またはファイル名]
+/report-kit:report [タスク番号またはファイル名]
 ```
 
 - `reports/` から対象タスクを読み込んでドキュメントを網羅的に調査

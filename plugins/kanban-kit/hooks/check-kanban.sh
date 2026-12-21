@@ -13,13 +13,43 @@ if [ ! -d "$KANBAN_DIR" ]; then
     exit 0
 fi
 
+has_completion_heading() {
+    awk '
+        {
+            sub(/\r$/, "")
+            if (match($0, /^ ? ? ?(```+|~~~+)/)) {
+                marker = substr($0, 1, RLENGTH)
+                rest = substr($0, RLENGTH + 1)
+                sub(/^ +/, "", marker)
+
+                if (fence != "") {
+                    if (substr(marker, 1, length(fence)) == fence && rest ~ /^[ \t]*$/)
+                        fence = ""
+                    next
+                }
+
+                if (marker ~ /^~/ || rest !~ /`/) {
+                    fence = marker
+                    next
+                }
+            }
+
+            if (fence == "" && /^ ? ? ?##[ \t]+完了サマリー([ \t]+#+)?[ \t]*$/) {
+                complete = 1
+                exit
+            }
+        }
+        END { exit !complete }
+    ' "$1"
+}
+
 incomplete=()
 for dir in "$KANBAN_DIR"/*/; do
     [ -d "$dir" ] || continue
     base="$(basename "$dir")"
     task_file="${dir}${base}.md"
     [ -f "$task_file" ] || continue
-    if ! grep -q "## 完了サマリー" "$task_file"; then
+    if ! has_completion_heading "$task_file"; then
         incomplete+=("$base")
     fi
 done
