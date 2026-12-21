@@ -1,6 +1,6 @@
 {
   "name": "kanban-kit",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Kanban ワークフロー一式（タスク追加・実行スキル、未完了リマインド hook）を提供するプラグイン",
   "author": {
     "name": "sinofseven"
