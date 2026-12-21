@@ -13,14 +13,14 @@ Claude CodeとCodex向けプラグイン集。複数のプラグインを提供�
 
 ```bash
 $ claude plugin marketplace add sinofseven/luciferous-ca-plugins
-$ claude plugin add kanban-kit@lkuciferous-ca-plugin
+$ claude plugin add kanban-kit@luciferous-ca-plugins
 ```
 
 ### Codex
 
 ```bash
 $ codex plugin marketplace add sinofseven/luciferous-ca-plugins
-$ codex plugin add kanban-kit@lkuciferous-ca-plugin
+$ codex plugin add kanban-kit@luciferous-ca-plugins
 ```
 
 ### プラグイン詳細
