@@ -1,2 +1,2 @@
-[plugins."kanban-kit@luciferous-ca-plugin"]
+[plugins."kanban-kit@luciferous-ca-plugins"]
 enabled = true
